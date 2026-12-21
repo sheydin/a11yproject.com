@@ -808,7 +808,13 @@
 			"additional": "Protean Studio",
 			"url": "https://contrast.tools"
 		},
-    {
+		{
+			"title": "DESIGN.md & WCAG 2.2 Focus Builder",
+			"description": "Free client-side WCAG 2.2 AA contrast, non-text border (1.4.11), dual-surface focus appearance (2.4.13), and target size checker with OKLCH auto-fix and token export.",
+			"additional": "Sheydin Studio",
+			"url": "https://sheydin.com/tools/design-md"
+		},
+		{
 			"title": "Hex Naw",
 			"description": "Hex Naw is a tool that helps designers and developers test entire color systems for contrast and accessibility. Plug in your palette or color system and let Hex Naw do the rest.",
 			"additional": "The Scenery",
